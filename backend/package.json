@@ -63,7 +63,7 @@
     "@google/generative-ai": "^0.24.1",
     "@kafkajs/confluent-schema-registry": "^3.9.0",
     "@langchain/core": "^0.3.75",
-    "@langchain/openai": "^0.6.11",
+    "@langchain/openai": "^1.4.1",
     "@langchain/textsplitters": "^0.1.0",
     "@mailchimp/mailchimp_marketing": "^3.0.80",
     "@nestjs/axios": "^4.0.1",
