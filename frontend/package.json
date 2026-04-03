@@ -73,7 +73,7 @@
     "@types/react-router-dom": "^5.3.3",
     "@uiw/codemirror-theme-vscode": "^4.24.2",
     "@uiw/react-codemirror": "^4.24.1",
-    "@xyflow/react": "^12.8.4",
+    "@xyflow/react": "^12.10.2",
     "axios": "^1.11.0",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
