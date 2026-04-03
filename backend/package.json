@@ -82,7 +82,7 @@
     "@paypal/checkout-server-sdk": "^1.0.3",
     "@qdrant/js-client-rest": "^1.15.1",
     "@qdrant/qdrant-js": "^1.15.1",
-    "@segment/analytics-node": "^2.3.0",
+    "@segment/analytics-node": "^3.0.0",
     "@sendgrid/client": "^8.1.5",
     "@sendgrid/mail": "^8.1.5",
     "@types/imap": "^0.8.42",
